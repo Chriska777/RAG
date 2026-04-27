@@ -1,0 +1,7 @@
+{
+  "deepseek": {
+    "api_key": "sk-替换成你的key",
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-v4-flash"
+  }
+}
